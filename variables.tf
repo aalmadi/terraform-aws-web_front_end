@@ -23,6 +23,12 @@ variable "environment" {
   description = "(Required) Environment of all resources"
 }
 
+variable "instance_tags" {
+  type = map(string)
+  description = "Custom tags for the EC2 instance"
+  default = {}
+}
+
 variable "instance_type" {
   type        = string
   description = "Instance type for Autoscale group"
